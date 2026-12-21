@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "nismerf.cinder-sky",
+  "version": "1.0.0",
+  "name": "Cinder Sky",
+  "author": "nismerf",
+  "description": "Three signal lamps light up above the depot as local jobs run.",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Signals.qml"
+  }
+}
