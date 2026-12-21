@@ -2,7 +2,7 @@
 
 A train rolls into the canyon at dusk. The headlight settles against the copper rails, the last coach stops at the depot, and the final frame becomes your wallpaper.
 
-![Cinder Sky with a Foot terminal showing the palette above the canyon railway](preview.png)
+![Cinder Sky on Omarchy with a canyon railway and airship at dusk, theme notes in Omawrite, source in Neovim and a frame from the intro in mpv](preview.png)
 
 Dark navy · warm ivory · turquoise signal lights · copper borders
 
